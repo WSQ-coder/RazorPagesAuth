@@ -1,0 +1,10 @@
+﻿@page "/"
+@* @attribute [Microsoft.AspNetCore.Authorization.Authorize(Roles = "admin,user")] *@
+@model IndexModel
+
+<h2>Welcome</h2>
+<p>Name: @Model.Name</p>
+<p>Role: @Model.Role</p>
+
+<p><a href="/admin">страница только для админов</a></p>
+<a href="/logout">Logout</a>

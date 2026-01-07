@@ -1,0 +1,6 @@
+﻿@page "/admin"
+@attribute [Microsoft.AspNetCore.Authorization.Authorize(Roles = "admin")]
+<h1>Admin Panel</h1>
+<p>Welcome, administrator!</p>
+
+<a href="/logout">Logout</a>
