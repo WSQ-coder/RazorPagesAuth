@@ -23,9 +23,10 @@ public class LoginModel : PageModel
 
     public async Task<IActionResult> OnPostAsync()
     {
-        if (string.IsNullOrEmpty(Email) || string.IsNullOrEmpty(Password))
-        {
-            ModelState.AddModelError("", "Email и пароль обязательны.");
+        //if (string.IsNullOrEmpty(Email) || string.IsNullOrEmpty(Password))
+        if (string.IsNullOrEmpty(Email))
+            {
+                ModelState.AddModelError("", "Email и пароль обязательны.");
             return Page();
         }
 
@@ -47,6 +48,8 @@ public class LoginModel : PageModel
         {
             new(ClaimsIdentity.DefaultNameClaimType, email),
             new(ClaimsIdentity.DefaultRoleClaimType, role)
+            //new(ClaimTypes.Name, email),
+            //new(ClaimTypes.Role, role)
         };
 
         var identity = new ClaimsIdentity(claims, CookieAuthenticationDefaults.AuthenticationScheme);

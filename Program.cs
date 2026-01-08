@@ -3,7 +3,7 @@ using Microsoft.AspNetCore.Authorization;
 
 var builder = WebApplication.CreateBuilder(args);
 
-// Включаем Razor Pages
+// Включаем Razor Pages - файлы в папке /Pages/
 builder.Services.AddRazorPages();
 
 // Настраиваем аутентификацию

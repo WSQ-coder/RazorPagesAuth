@@ -1,5 +1,5 @@
 ﻿@page "/"
-@* @attribute [Microsoft.AspNetCore.Authorization.Authorize(Roles = "admin,user")] *@
+@attribute [Microsoft.AspNetCore.Authorization.Authorize(Roles = "admin,user")]
 @model IndexModel
 
 <h2>Welcome</h2>
@@ -7,4 +7,10 @@
 <p>Role: @Model.Role</p>
 
 <p><a href="/admin">страница только для админов</a></p>
-<a href="/logout">Logout</a>
+<p><a href="/logout">Logout</a></p>
+
+
+@if (User.IsInRole("admin"))
+{   <p>Этот текст видят только администраторы.</p>
+    <a href="/admin">Админка</a>
+}
