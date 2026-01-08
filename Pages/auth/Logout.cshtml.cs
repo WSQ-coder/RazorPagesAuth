@@ -5,7 +5,7 @@ using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.RazorPages;
 
 
-namespace RazorPagesAuth.Pages;
+//namespace RazorPagesAuth.Pages.auth;
 
 public class LogoutModel : PageModel
 {
